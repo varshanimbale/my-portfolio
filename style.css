@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* font-family: "Dancing Script", cursive; */
+
+
+.colo:hover{
+    color: rgb(219, 63, 63);
+    font-size: 17px;
+}
+.head2{
+    font-family: "Dancing Script", cursive;
+    font-weight: bold;
+    font-size: 35px;
+ 
+}
+.head2:hover{
+    font-size: 36px;
+}
+.btn:hover{
+   
+  background-color: black !important;
+}
+.head4{
+    font-size: 40px;
+}
+
+
+/* .im>img{
+    border: 3px solid rgb(219, 63, 63);
+    border-radius: 50%;
+    height: 100%;
+    width: 100%;
+} */
+ .im > img {
+    border-radius: 51%;
+   height: 382px;
+  width: 382px; 
+     margin-top: 8% !important;
+     margin-left: 15% !important;
+  border: 3px solid rgb(219, 63, 63);
+  /* border-radius: 50%; */
+  
+  object-fit: cover; 
+  animation: slideimg 1s ease;
+}
+ .im > img:hover{
+   border-radius: 0%;
+     height: 380px;
+  width: 380px;
+ }
+ .im1 {
+   
+   height: 390px;
+  width: 382px; 
+     margin-top: 5% !important;
+     margin-left: 20% !important;
+  border: 3px solid rgb(219, 63, 63);
+  /* border-radius: 50%; */
+  
+  object-fit: cover; 
+}
+.im1:hover{
+   
+   height: 393px;
+  width: 385px; 
+     margin-top: 5% !important;
+     margin-left: 20% !important;
+  border: 3px solid rgb(219, 63, 63);
+  /* border-radius: 50%; */
+  
+  object-fit: cover; 
+}
+.ab{
+    margin-top: 7%;
+   text-align: center;
+   font-size: 35px;
+}
+.ab:hover{
+
+   font-size: 37px;
+}
+.txt{
+    margin-top: 10%;
+    margin-left: 17%;
+    margin-right: 17%;
+}
+.im5{
+  height: 170px;
+  width: 170px;
+  border: 3px solid rgb(219, 63, 63);
+  border-radius: 6%;
+}
+.im5:hover{
+  height: 173px;
+  width: 173px;
+}
+.card{
+  gap: 10px;
+  
+ margin: auto;
+  display: grid;
+  grid-template-columns:repeat(4,1fr);
+  height: 50%;
+  width: 50%;
+}
+.cd1{
+  gap: 10px;
+  /* background-color: black; */
+ margin: auto;
+  display: grid;
+  grid-template-columns:repeat(2,1fr);
+  height: 50%;
+ gap: 10px;
+  width: 50%;
+}
+.cb{
+  border: 3px solid rgb(219, 63, 63);
+  padding: 4%;
+  height: 150px;
+  border-radius: 8px;
+  box-shadow: 0 0 3px rgb(219, 63, 63);
+  width: 300px;
+  
+  
+}
+.cb:hover{
+
+  padding: 4.3%;
+  box-shadow: 0 0 10px rgb(219, 63, 63);
+}
+
+@media (min-width:576px) and (max-width:1024px) {
+  .im4{
+    flex-direction: column;
+
+  }  
+ .txt{
+       margin-top: 5%;
+       text-align: center;
+       flex-direction: column;
+    } 
+}
+.anim{
+  animation: slidein 1s ease;
+}
+@keyframes slidein {
+  0%{
+transform: translateX(-100vh) ;
+  }
+  100%{
+    
+  }
+}
+@keyframes slideimg {
+  0%{
+      height: 0px;
+      width: 0px;
+  }
+
+  100%{
+    height: 382px;
+    width: 382px;
+  }
+}
+@keyframes slideout {
+  0%{
+transform: translateX(100vh) ;
+  }
+  100%{
+    
+  }
+}
+.anim2{
+  animation: slideout 1s ease;
+}
+@keyframes slideout1 {
+  0%{
+transform: translateX(-100vh) ;
+  }
+  100%{
+    
+  }
+}
+.im1{
+ animation: slideout1 1s ease;
+}
+.con{
+  font-size: 18px; 
+}
+.con:hover{
+  font-size: 20px;
+  
+}
+.cd1{
+  margin-bottom: 50px;
+}
+.cb p {
+  text-align: justify;
+  font-size: 16px;
+}
+.cb h3 {
+  text-align: center;
+  font-size: 22px;
+}
+.cb:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+}
